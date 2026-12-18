@@ -1,3 +1,4 @@
+
 trigger:
   - main
 
@@ -28,12 +29,31 @@ stages:
         displayName: Docker Build and Push
 
         steps:
-          -
-- task: Docker@2
-  inputs:
-    containerRegistry: 'anrayudu-svc'
-    repository: 'anrayudu-vm'
-    command: 'buildAndPush'
-    Dockerfile: '$(dockerfilepath)'
-    buildContext: '$(buildcontext)'
-    tags: '$(tag)'
+          - task: Docker@2
+            displayName: Build and Push Docker Image
+            inputs:
+              containerRegistry: '$(dockerRegistryServiceConnection)'
+              repository: '$(repository)'
+              command: 'buildAndPush'
+              Dockerfile: '$(dockerfilepath)'
+              buildContext: '$(buildContext)'
+              tags: |
+                $(tag)
+
+  # ==========================================
+  # STAGE 2: DEPLOYMENT STAGE
+  # ==========================================
+
+  - stage: deploymentstage
+    displayName: Deployment Stage
+    dependsOn: buildstage
+    condition: succeeded()
+
+    jobs:
+      - job: deploymentjob
+        displayName: Deploy Application
+        steps:
+          - script: |
+              echo "Docker image build and push completed successfully."
+              echo "Image: $(containerRegistry)/$(repository):$(tag)"
+            displayName: Verify Docker Image Details
