@@ -1,12 +1,9 @@
 
-
-
-
 trigger:
   - main
 
 pool:
-  vmImage: 'ubuntu-latest'
+  name: Default
 
 variables:
   dockerRegistryServiceConnection: 'anrayudu-svc'
@@ -35,3 +32,6 @@ stages:
               buildContext: '$(buildContext)'
               tags: |
                 $(tag)
+
+
+
