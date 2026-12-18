@@ -1,34 +1,38 @@
-
 trigger:
   - main
 
 pool:
-   vmImage:  'ubuntu-latest'
+  vmImage:  'ubuntu-latest'
 
 variables:
   dockerRegistryServiceConnection: 'anrayudu-svc'
-  containerRegistry: 'anandacr01.azurecr.io'
+  containerRegistry: 'offinregistry.azurecr.io'
   repository: 'anrayudu-vm'
   dockerfilepath: '$(Build.SourcesDirectory)/Dockerfile'
   buildContext: '$(Build.SourcesDirectory)'
   tag: '$(Build.BuildId)'
 
+
 stages:
+
+  # ==========================================
+  # STAGE 1: BUILD AND PUSH DOCKER IMAGE
+  # ==========================================
+
   - stage: buildstage
-    displayName: Docker Build and Push Stage
+    displayName: Docker Build Stage
 
     jobs:
       - job: buildjob
-        displayName: Build and Push Docker Image
+        displayName: Docker Build and Push
 
         steps:
-          - task: Docker@2
-            displayName: Build and Push Docker Image
-            inputs:
-              containerRegistry: '$(dockerRegistryServiceConnection)'
-              repository: '$(repository)'
-              command: 'buildAndPush'
-              Dockerfile: '$(dockerfilepath)'
-              buildContext: '$(buildContext)'
-              tags: |
-                $(tag)
+           - task: Docker@2
+             inputs:
+               containerRegistry: 'anrayudu-svc'
+               repository: 'anrayudu-vm'
+               command: 'buildAndPush'
+               Dockerfile: '$(dockerfilepath)'
+               buildContext: '$(builcontext)'
+               tags: '$(tag)'
+               
