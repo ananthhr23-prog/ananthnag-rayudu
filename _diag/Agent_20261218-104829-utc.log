@@ -1,0 +1,1067 @@
+﻿[2026-12-18 10:48:29Z INFO HostContext] HTTP Trace Environment Variable: ''
+[2026-12-18 10:48:29Z INFO HostContext] HTTP trace not enabled - environment variable not set or false
+[2026-12-18 10:48:29Z VERB AgentProcess] Entering MainAsync
+[2026-12-18 10:48:29Z INFO AgentProcess] Agent package win-x64.
+[2026-12-18 10:48:29Z INFO AgentProcess] Running on Windows (X64).
+[2026-12-18 10:48:29Z INFO AgentProcess] RuntimeInformation: Microsoft Windows 10.0.26300.
+[2026-12-18 10:48:29Z VERB Terminal] Entering Initialize
+[2026-12-18 10:48:29Z INFO AgentProcess] Version: 5.282.0
+[2026-12-18 10:48:29Z INFO AgentProcess] Commit: f183ada4d3c772515f58fbec943591be4ebdea97
+[2026-12-18 10:48:29Z INFO AgentProcess] Culture: en-IN
+[2026-12-18 10:48:29Z INFO AgentProcess] UI Culture: en-US
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:48:29Z INFO AgentProcess] Validating directory permissions for: 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:48:29Z VERB AgentProcess] Configuring Windows-specific settings and validating prerequisites
+[2026-12-18 10:48:29Z VERB PowerShellExeUtil] Entering Initialize
+[2026-12-18 10:48:29Z VERB PowerShellExeUtil] Entering GetPath
+[2026-12-18 10:48:29Z VERB PowerShellExeUtil] Candidate generation: '1'
+[2026-12-18 10:48:29Z VERB PowerShellExeUtil] Candidate generation: '3'
+[2026-12-18 10:48:29Z INFO PowerShellExeUtil] Generation: '1'
+[2026-12-18 10:48:29Z INFO PowerShellExeUtil] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\PowerShell\1\PowerShellEngine', value name 'PowerShellVersion' is null.
+[2026-12-18 10:48:29Z INFO PowerShellExeUtil] Unable to determine the Powershell engine version.  Possibly Powershell is not installed.
+[2026-12-18 10:48:29Z INFO PowerShellExeUtil] Generation: '3'
+[2026-12-18 10:48:29Z INFO PowerShellExeUtil] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\PowerShell\3\PowerShellEngine', value name 'PowerShellVersion': '5.1.26100.9818'
+[2026-12-18 10:48:29Z INFO PowerShellExeUtil] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\PowerShell\3\PowerShellEngine', value name 'ApplicationBase': 'C:\Windows\System32\WindowsPowerShell\v1.0'
+[2026-12-18 10:48:29Z INFO AgentProcess] PowerShell validation successful - compatible version found
+[2026-12-18 10:48:29Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\.NETFramework', value name 'InstallRoot': 'C:\Windows\Microsoft.NET\Framework64\'
+[2026-12-18 10:48:29Z INFO AgentProcess] Key name 'SOFTWARE\Microsoft\NET Framework Setup\NDP' contains sub keys:
+[2026-12-18 10:48:29Z INFO AgentProcess]  'CDF'
+[2026-12-18 10:48:29Z INFO AgentProcess]  'v4'
+[2026-12-18 10:48:29Z INFO AgentProcess]  'v4.0'
+[2026-12-18 10:48:29Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4', value name 'Version' is null.
+[2026-12-18 10:48:29Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4', value name '' is null.
+[2026-12-18 10:48:29Z INFO AgentProcess] Key name 'SOFTWARE\Microsoft\NET Framework Setup\NDP\v4' contains sub keys:
+[2026-12-18 10:48:29Z INFO AgentProcess]  'Client'
+[2026-12-18 10:48:29Z INFO AgentProcess]  'Full'
+[2026-12-18 10:48:29Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Client', value name 'Version': '4.8.10008'
+[2026-12-18 10:48:29Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Client', value name 'Install': '1'
+[2026-12-18 10:48:29Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Client', value name 'InstallPath': 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\'
+[2026-12-18 10:48:29Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Client', value name 'Release': '534296'
+[2026-12-18 10:48:29Z INFO AgentProcess] Type is System.Int32
+[2026-12-18 10:48:29Z INFO AgentProcess] Interpreted version: 4.7.0
+[2026-12-18 10:48:29Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Full', value name 'Version': '4.8.10008'
+[2026-12-18 10:48:29Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Full', value name 'Install': '1'
+[2026-12-18 10:48:29Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Full', value name 'InstallPath': 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\'
+[2026-12-18 10:48:29Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Full', value name 'Release': '534296'
+[2026-12-18 10:48:29Z INFO AgentProcess] Type is System.Int32
+[2026-12-18 10:48:29Z INFO AgentProcess] Interpreted version: 4.7.0
+[2026-12-18 10:48:29Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4.0', value name 'Version' is null.
+[2026-12-18 10:48:29Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4.0', value name '': 'deprecated'
+[2026-12-18 10:48:29Z INFO AgentProcess] Found 2 versions:
+[2026-12-18 10:48:29Z INFO AgentProcess]  4.7.0
+[2026-12-18 10:48:29Z INFO AgentProcess]  4.7.0
+[2026-12-18 10:48:29Z INFO AgentProcess] Testing for min NET Framework version: '4.5'
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:48:29Z VERB PromptManager] Entering Initialize
+[2026-12-18 10:48:29Z INFO CommandSettings] Run {
+  "Commit": false,
+  "Diagnostics": false,
+  "RunOnce": false,
+  "StartupType": null,
+  "DebugMode": false,
+  "Help": false,
+  "Version": false
+}
+[2026-12-18 10:48:29Z INFO AgentProcess] Command line arguments parsed successfully - ready for command execution
+[2026-12-18 10:48:29Z VERB Agent] Entering Initialize
+[2026-12-18 10:48:29Z VERB AgentProcess] Delegating command execution to Agent service
+[2026-12-18 10:48:29Z VERB Agent] Entering ExecuteCommand
+[2026-12-18 10:48:29Z VERB Agent] Initializing core services...
+[2026-12-18 10:48:29Z VERB VstsAgentWebProxy] Entering Initialize
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:48:29Z INFO HostContext] Well known config file 'Proxy': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.proxy'
+[2026-12-18 10:48:29Z VERB VstsAgentWebProxy] Proxy address: 
+[2026-12-18 10:48:29Z INFO VstsAgentWebProxy] No proxy setting found.
+[2026-12-18 10:48:29Z VERB AgentCertificateManager] Entering Initialize
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:48:29Z INFO HostContext] Well known config file 'Certificates': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.certificates'
+[2026-12-18 10:48:29Z INFO AgentCertificateManager] No certificate setting found.
+[2026-12-18 10:48:29Z VERB ConfigurationManager] Entering Initialize
+[2026-12-18 10:48:29Z VERB ConfigurationManager] Creating _store
+[2026-12-18 10:48:29Z VERB ConfigurationStore] Entering Initialize
+[2026-12-18 10:48:29Z INFO ConfigurationStore] currentAssemblyLocation: {0}
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:48:29Z INFO ConfigurationStore] binPath: {0}
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:48:29Z INFO ConfigurationStore] RootFolder: {0}
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:48:29Z INFO HostContext] Well known config file 'Agent': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.agent'
+[2026-12-18 10:48:29Z INFO ConfigurationStore] ConfigFilePath: {0}
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:48:29Z INFO HostContext] Well known config file 'Credentials': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials'
+[2026-12-18 10:48:29Z INFO ConfigurationStore] CredFilePath: {0}
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:48:29Z INFO HostContext] Well known config file 'Service': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.service'
+[2026-12-18 10:48:29Z INFO ConfigurationStore] ServiceConfigFilePath: {0}
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:48:29Z INFO HostContext] Well known config file 'Autologon': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.autologon'
+[2026-12-18 10:48:29Z INFO ConfigurationStore] AutoLogonSettingsFilePath: {0}
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:48:29Z INFO HostContext] Well known config file 'Options': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.options'
+[2026-12-18 10:48:29Z INFO ConfigurationStore] RuntimeOptionsFilePath: {0}
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:48:29Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:48:29Z INFO HostContext] Well known config file 'SetupInfo': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.setup_info'
+[2026-12-18 10:48:29Z INFO ConfigurationStore] SetupInfoFilePath: {0}
+[2026-12-18 10:48:29Z VERB ConfigurationManager] store created
+[2026-12-18 10:48:29Z VERB LocationServer] Entering Initialize
+[2026-12-18 10:48:29Z INFO Agent] Loading agent configuration from settings store
+[2026-12-18 10:48:29Z INFO ConfigurationManager] LoadSettings
+[2026-12-18 10:48:29Z INFO ConfigurationStore] IsConfigured()
+[2026-12-18 10:48:29Z INFO ConfigurationStore] IsConfigured: True
+[2026-12-18 10:48:29Z INFO ConfigurationManager] Is configured: True
+[2026-12-18 10:48:29Z INFO ConfigurationStore] Read setting file: 171 chars
+[2026-12-18 10:48:30Z INFO ConfigurationManager] Settings Loaded
+[2026-12-18 10:48:30Z INFO ConfigurationStore] IsServiceConfigured()
+[2026-12-18 10:48:30Z INFO ConfigurationStore] IsServiceConfigured: False
+[2026-12-18 10:48:30Z INFO ConfigurationStore] IsConfigured()
+[2026-12-18 10:48:30Z INFO ConfigurationStore] IsConfigured: True
+[2026-12-18 10:48:30Z INFO ConfigurationManager] Is configured: True
+[2026-12-18 10:48:30Z VERB Agent] Agent configuration loaded successfully, Configured as service: 'False'
+[2026-12-18 10:48:30Z INFO Agent] Could not parse the argument value '' for StartupType. Defaulting to Manual
+[2026-12-18 10:48:30Z INFO Agent] Set agent startup type - Manual
+[2026-12-18 10:48:30Z INFO CommandSettings] Flag 'debug': 'False'
+[2026-12-18 10:48:30Z VERB ConfigurationStore] Entering IsAutoLogonConfigured
+[2026-12-18 10:48:30Z INFO ConfigurationStore] IsAutoLogonConfigured: False
+[2026-12-18 10:48:30Z VERB TelemetryPublisher] Entering Initialize
+[2026-12-18 10:48:30Z VERB CustomerIntelligenceServer] Entering Initialize
+[2026-12-18 10:48:30Z VERB CredentialManager] Entering Initialize
+[2026-12-18 10:48:30Z INFO ConfigurationStore] HasCredentials()
+[2026-12-18 10:48:30Z INFO ConfigurationStore] stored True
+[2026-12-18 10:48:30Z INFO CredentialManager] GetCredentialProvider
+[2026-12-18 10:48:30Z INFO CredentialManager] Creating type OAuth
+[2026-12-18 10:48:30Z INFO CredentialManager] Creating credential type: OAuth
+[2026-12-18 10:48:30Z VERB CredentialManager] Created credential type
+[2026-12-18 10:48:30Z VERB RSAEncryptedFileKeyManager] Entering Initialize
+[2026-12-18 10:48:30Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:48:30Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:48:30Z INFO HostContext] Well known config file 'RSACredentials': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams'
+[2026-12-18 10:48:30Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:30Z INFO ConfigurationManager] LoadSettings
+[2026-12-18 10:48:30Z INFO ConfigurationStore] IsConfigured()
+[2026-12-18 10:48:30Z INFO ConfigurationStore] IsConfigured: True
+[2026-12-18 10:48:30Z INFO ConfigurationManager] Is configured: True
+[2026-12-18 10:48:30Z INFO ConfigurationManager] Settings Loaded
+[2026-12-18 10:48:30Z VERB VisualStudioServices] Started POST request to https://dev.azure.com/anadha/_apis/CustomerIntelligence/Events
+[2026-12-18 10:48:30Z VERB VisualStudioServices] Created OAuth issued token provider instance 38163566 (Bearer)
+[2026-12-18 10:48:31Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Bearer authorization_uri=https://login.microsoftonline.com/985ce651-1760-4d74-94b8-e37b07aa5767, Basic realm="https://tfsprodsbr3.visualstudio.com/", TFS-Federated
+X-TFS-ProcessId: ed99cd0f-e2c8-4f31-b12d-838f63150d9a
+ActivityId: 2bdc05ca-787b-49a9-adcd-4b93f425531a
+X-TFS-Session: 1510ac07-e244-477d-a043-b68304ac7652
+X-VSS-E2EID: 7997f2a2-4b1e-4831-89ff-87bc62725e52
+X-VSS-SenderDeploymentId: 0189cb7a-699c-70a7-ea66-12d461ef0b48
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodsbr3.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/anadha/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/anadha/
+X-VSS-ResourceTenant: 985ce651-1760-4d74-94b8-e37b07aa5767
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodsbr2.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fanadha%2F_apis%2FCustomerIntelligence%2FEvents&redirect=1&hid=016d8a91-2097-4f46-a7bf-c81f3c05fc31&context=eyJodCI6MiwiaGlkIjoiN2RmYTliYTItZjgzNC00M2MxLWFjOTktZjg1ODBjNTI5NjQ2IiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+X-RateLimit-Cost: 0
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Request-Context: appId=cid-v1:55e5a7bf-8fff-4738-9542-363bfb2b4d4c
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: 58EA3815C9B64CCEBA7BE1FF77CC6B2B Ref B: PNQ241100405036 Ref C: 2026-12-18T10:48:30Z
+Date: Fri, 18 Dec 2026 10:48:30 GMT
+
+[2026-12-18 10:48:31Z VERB VisualStudioServices] Started authentication
+[2026-12-18 10:48:31Z VERB VisualStudioServices] OAuth issued token provider instance 38163566 is acquiring a token
+[2026-12-18 10:48:31Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:31Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:33Z INFO VisualStudioServices] AAD Correlation ID for this token request: Unknown
+[2026-12-18 10:48:33Z VERB VisualStudioServices] OAuth issued token provider instance 38163566 acquired new token instance 35236192
+[2026-12-18 10:48:33Z VERB VisualStudioServices] Finished authentication
+[2026-12-18 10:48:33Z VERB VisualStudioServices] OAuth issued token provider instance 38163566 validated token instance 35236192
+[2026-12-18 10:48:33Z VERB VisualStudioServices] Finished POST request to https://dev.azure.com/anadha/_apis/CustomerIntelligence/Events with status code 204
+[2026-12-18 10:48:33Z INFO TelemetryPublisher] Published listener telemetry event [Area:PipelinesTasks, Feature:AgentListener]
+[2026-12-18 10:48:33Z INFO CommandSettings] Flag 'once': 'False'
+[2026-12-18 10:48:33Z INFO CommandSettings] Flag 'once': 'False'
+[2026-12-18 10:48:33Z VERB Agent] Entering RunAsync
+[2026-12-18 10:48:33Z INFO Agent] Entering main agent execution loop(RunAsync)
+[2026-12-18 10:48:33Z VERB FeatureFlagProvider] Entering Initialize
+[2026-12-18 10:48:33Z VERB Agent] GetFeatureFlagAsync
+[2026-12-18 10:48:33Z INFO ConfigurationStore] HasCredentials()
+[2026-12-18 10:48:33Z INFO ConfigurationStore] stored True
+[2026-12-18 10:48:33Z INFO CredentialManager] GetCredentialProvider
+[2026-12-18 10:48:33Z INFO CredentialManager] Creating type OAuth
+[2026-12-18 10:48:33Z INFO CredentialManager] Creating credential type: OAuth
+[2026-12-18 10:48:33Z VERB CredentialManager] Created credential type
+[2026-12-18 10:48:33Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:33Z INFO ConfigurationManager] LoadSettings
+[2026-12-18 10:48:33Z INFO ConfigurationStore] IsConfigured()
+[2026-12-18 10:48:33Z INFO ConfigurationStore] IsConfigured: True
+[2026-12-18 10:48:33Z INFO ConfigurationManager] Is configured: True
+[2026-12-18 10:48:33Z INFO ConfigurationManager] Settings Loaded
+[2026-12-18 10:48:33Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/anadha/_apis/FeatureFlags/DistributedTask.Agent.CheckPsModulesLocations
+[2026-12-18 10:48:33Z VERB VisualStudioServices] Created OAuth issued token provider instance 60375305 (Bearer)
+[2026-12-18 10:48:34Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Bearer authorization_uri=https://login.microsoftonline.com/985ce651-1760-4d74-94b8-e37b07aa5767, Basic realm="https://tfsprodsbr3.visualstudio.com/", TFS-Federated
+X-TFS-ProcessId: 3086ecd1-3a0e-4259-9c05-36aeeed97076
+ActivityId: 9a3f441b-af5e-476e-82ed-c2172d110145
+X-TFS-Session: 1510ac07-e244-477d-a043-b68304ac7652
+X-VSS-E2EID: 6fa09012-91b5-40a6-8b93-fde5fdbe681e
+X-VSS-SenderDeploymentId: 0189cb7a-699c-70a7-ea66-12d461ef0b48
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodsbr3.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/anadha/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/anadha/
+X-VSS-ResourceTenant: 985ce651-1760-4d74-94b8-e37b07aa5767
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodsbr2.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fanadha%2F_apis%2FFeatureFlags%2FDistributedTask.Agent.CheckPsModulesLocations%3FcheckFeatureExists%3DFalse&redirect=1&hid=016d8a91-2097-4f46-a7bf-c81f3c05fc31&context=eyJodCI6MiwiaGlkIjoiN2RmYTliYTItZjgzNC00M2MxLWFjOTktZjg1ODBjNTI5NjQ2IiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+X-RateLimit-Cost: 0
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Request-Context: appId=cid-v1:55e5a7bf-8fff-4738-9542-363bfb2b4d4c
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: 8F43B1815EDC44129F7BCF5E1F30627D Ref B: PNQ241100403036 Ref C: 2026-12-18T10:48:34Z
+Date: Fri, 18 Dec 2026 10:48:34 GMT
+
+[2026-12-18 10:48:34Z VERB VisualStudioServices] Started authentication
+[2026-12-18 10:48:34Z VERB VisualStudioServices] OAuth issued token provider instance 60375305 is acquiring a token
+[2026-12-18 10:48:34Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:34Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:36Z INFO VisualStudioServices] AAD Correlation ID for this token request: Unknown
+[2026-12-18 10:48:36Z VERB VisualStudioServices] OAuth issued token provider instance 60375305 acquired new token instance 36963566
+[2026-12-18 10:48:36Z VERB VisualStudioServices] Finished authentication
+[2026-12-18 10:48:36Z WARN VisualStudioServices] Retrieving an AAD auth token took a long time (2.4569754 seconds)
+[2026-12-18 10:48:37Z VERB VisualStudioServices] OAuth issued token provider instance 60375305 validated token instance 36963566
+[2026-12-18 10:48:37Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/anadha/_apis/FeatureFlags/DistributedTask.Agent.CheckPsModulesLocations with status code 200
+[2026-12-18 10:48:37Z INFO Agent] Initializing message listener - establishing connection to Azure DevOps
+[2026-12-18 10:48:37Z VERB MessageListener] Entering Initialize
+[2026-12-18 10:48:37Z VERB AgentServer] Entering Initialize
+[2026-12-18 10:48:37Z VERB MessageListener] Entering CreateSessionAsync
+[2026-12-18 10:48:37Z INFO MessageListener] Progressive backoff knob value: False
+[2026-12-18 10:48:37Z INFO ConfigurationManager] LoadSettings
+[2026-12-18 10:48:37Z INFO ConfigurationStore] IsConfigured()
+[2026-12-18 10:48:37Z INFO ConfigurationStore] IsConfigured: True
+[2026-12-18 10:48:37Z INFO ConfigurationManager] Is configured: True
+[2026-12-18 10:48:37Z INFO ConfigurationManager] Settings Loaded
+[2026-12-18 10:48:37Z INFO MessageListener] {
+  "AgentId": 13,
+  "AgentName": "anrayudu-pool",
+  "PoolId": 1,
+  "PoolName": "Default",
+  "ServerUrl": "https://dev.azure.com/anadha/",
+  "WorkFolder": "_work"
+}
+[2026-12-18 10:48:37Z INFO Terminal] WRITE LINE: Scanning for tool capabilities.
+[2026-12-18 10:48:37Z VERB CapabilitiesManager] Entering Initialize
+[2026-12-18 10:48:37Z VERB CapabilitiesManager] Entering GetCapabilitiesAsync
+[2026-12-18 10:48:37Z VERB ExtensionManager] Entering Initialize
+[2026-12-18 10:48:37Z INFO ExtensionManager] Getting extensions for interface: '{0}'
+[2026-12-18 10:48:37Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Capabilities.AgentCapabilitiesProvider, Microsoft.VisualStudio.Services.Agent
+[2026-12-18 10:48:37Z VERB AgentCapabilitiesProvider] Entering Initialize
+[2026-12-18 10:48:37Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Capabilities.EnvironmentCapabilitiesProvider, Microsoft.VisualStudio.Services.Agent
+[2026-12-18 10:48:37Z VERB EnvironmentCapabilitiesProvider] Entering Initialize
+[2026-12-18 10:48:37Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Capabilities.PowerShellCapabilitiesProvider, Microsoft.VisualStudio.Services.Agent
+[2026-12-18 10:48:37Z VERB PowerShellCapabilitiesProvider] Entering Initialize
+[2026-12-18 10:48:37Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Capabilities.UserCapabilitiesProvider, Microsoft.VisualStudio.Services.Agent
+[2026-12-18 10:48:37Z VERB UserCapabilitiesProvider] Entering Initialize
+[2026-12-18 10:48:37Z VERB EnvironmentCapabilitiesProvider] Entering GetCapabilitiesAsync
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'ALLUSERSPROFILE': 'C:\ProgramData'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'APPDATA': 'C:\Users\anant\AppData\Roaming'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'CommonProgramFiles': 'C:\Program Files\Common Files'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'CommonProgramFiles(x86)': 'C:\Program Files (x86)\Common Files'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'CommonProgramW6432': 'C:\Program Files\Common Files'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'COMPUTERNAME': 'HR'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'ComSpec': 'C:\Windows\system32\cmd.exe'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'DriverData': 'C:\Windows\System32\Drivers\DriverData'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'HOMEDRIVE': 'C:'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'HOMEPATH': '\Users\anant'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'LOCALAPPDATA': 'C:\Users\anant\AppData\Local'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'LOGONSERVER': '\\HR'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'NUMBER_OF_PROCESSORS': '12'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'OneDrive': 'C:\Users\anant\OneDrive'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'OneDriveConsumer': 'C:\Users\anant\OneDrive'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'OS': 'Windows_NT'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'Path': 'C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Git\cmd;C:\Users\anant\AppData\Local\Microsoft\WindowsApps;C:\Users\anant\AppData\Local\Microsoft\WinGet\Links;C:\Users\anant\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\anant\AppData\Local\GitHubCopilotCLI\;C:\Users\anant\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\anant\AppData\Local\GitHubDesktop\bin'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'PATHEXT': '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'PROCESSOR_ARCHITECTURE': 'AMD64'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'PROCESSOR_IDENTIFIER': 'Intel64 Family 6 Model 186 Stepping 2, GenuineIntel'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'PROCESSOR_LEVEL': '6'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'PROCESSOR_REVISION': 'ba02'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'ProgramData': 'C:\ProgramData'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'ProgramFiles': 'C:\Program Files'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'ProgramFiles(x86)': 'C:\Program Files (x86)'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'ProgramW6432': 'C:\Program Files'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'PROMPT': '$P$G'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Skipping: 'PSModulePath'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'PUBLIC': 'C:\Users\Public'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'SESSIONNAME': 'Console'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'SystemDrive': 'C:'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'SystemRoot': 'C:\Windows'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'TEMP': 'C:\Users\anant\AppData\Local\Temp'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'TMP': 'C:\Users\anant\AppData\Local\Temp'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'USERDOMAIN': 'HR'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'USERDOMAIN_ROAMINGPROFILE': 'HR'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'USERNAME': 'anant'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'USERPROFILE': 'C:\Users\anant'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'VERBOSE_ARG': ''SilentlyContinue''
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'windir': 'C:\Windows'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'WSLENV': 'WT_SESSION:WT_PROFILE_ID:'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'WT_PROFILE_ID': '{61c54bbd-c2c6-5271-96e7-009a87ff44bf}'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'WT_SESSION': '4e9fc521-a884-4286-b6ae-8d71516ce562'
+[2026-12-18 10:48:37Z INFO EnvironmentCapabilitiesProvider] Adding 'ZES_ENABLE_SYSMAN': '1'
+[2026-12-18 10:48:37Z VERB PowerShellCapabilitiesProvider] Entering GetCapabilitiesAsync
+[2026-12-18 10:48:37Z VERB PowerShellExeUtil] Entering GetPath
+[2026-12-18 10:48:37Z VERB PowerShellExeUtil] Candidate generation: '1'
+[2026-12-18 10:48:37Z VERB PowerShellExeUtil] Candidate generation: '3'
+[2026-12-18 10:48:37Z INFO PowerShellExeUtil] Generation: '1'
+[2026-12-18 10:48:37Z INFO PowerShellExeUtil] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\PowerShell\1\PowerShellEngine', value name 'PowerShellVersion' is null.
+[2026-12-18 10:48:37Z INFO PowerShellExeUtil] Unable to determine the Powershell engine version.  Possibly Powershell is not installed.
+[2026-12-18 10:48:37Z INFO PowerShellExeUtil] Generation: '3'
+[2026-12-18 10:48:37Z INFO PowerShellExeUtil] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\PowerShell\3\PowerShellEngine', value name 'PowerShellVersion': '5.1.26100.9818'
+[2026-12-18 10:48:37Z INFO PowerShellExeUtil] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\PowerShell\3\PowerShellEngine', value name 'ApplicationBase': 'C:\Windows\System32\WindowsPowerShell\v1.0'
+[2026-12-18 10:48:37Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:48:37Z VERB ProcessInvokerWrapper] Entering Initialize
+[2026-12-18 10:48:37Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-18 10:48:37Z INFO ProcessInvokerWrapper]   File name: 'C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe'
+[2026-12-18 10:48:37Z INFO ProcessInvokerWrapper]   Arguments: '-NoLogo -Sta -NoProfile -NonInteractive -ExecutionPolicy RemoteSigned -Command ". 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-Capabilities.ps1'"'
+[2026-12-18 10:48:37Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell'
+[2026-12-18 10:48:37Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-18 10:48:37Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-18 10:48:37Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'True'
+[2026-12-18 10:48:37Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-18 10:48:37Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2026-12-18 10:48:37Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-18 10:48:37Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-12-18 10:48:37Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2026-12-18 10:48:37Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2026-12-18 10:48:37Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2026-12-18 10:48:37Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2026-12-18 10:48:37Z INFO ProcessInvokerWrapper] OOM score adjustment is Linux-only.
+[2026-12-18 10:48:37Z INFO ProcessInvokerWrapper] Process started, waiting for process exit.
+[2026-12-18 10:48:37Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-AndroidSdkCapabilities.ps1
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'CurrentUser', view 'Default', key name 'SOFTWARE\Android SDK Tools', value name 'Path'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'SOFTWARE\Android SDK Tools', value name 'Path'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'SOFTWARE\Android SDK Tools', value name 'Path'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-AntCapabilities.ps1
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: 'env:ANT_HOME'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Value not found or is empty.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-ApplicationCapabilities.ps1
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking for application: 'npm'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking for application: 'gulp'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking for application: 'node'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking for application: 'bower'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking for application: 'grunt'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking for application: 'svn'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking for application: 'cmake'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking for application: 'docker'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: ##vso[agent.capability name=docker]C:\Program Files\Docker\Docker\resources\bin\docker.exe
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] Adding 'docker': 'C:\Program Files\Docker\Docker\resources\bin\docker.exe'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-AzureGuestAgentCapabilities.ps1
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-AzurePowerShellCapabilities.ps1
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Env:PSModulePath: 'C:\Users\anant\OneDrive\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\Windows\system32\WindowsPowerShell\v1.0\Modules'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Attempting to find the module 'Az.Accounts' from the module path.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Attempting to find the module 'AzureRM' from the module path.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking if path exists: C:\Program Files (x86)\Microsoft SDKs\Azure\PowerShell\ResourceManager\AzureResourceManager\AzureRM.Profile\AzureRM.Profile.psd1
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking if path exists: C:\Program Files\Microsoft SDKs\Azure\PowerShell\ResourceManager\AzureResourceManager\AzureRM.Profile\AzureRM.Profile.psd1
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Attempting to find the module 'Azure' from the module path.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking if path exists: C:\Program Files (x86)\Microsoft SDKs\Azure\PowerShell\ServiceManagement\Azure\Azure.psd1
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking if path exists: C:\Program Files\Microsoft SDKs\Azure\PowerShell\ServiceManagement\Azure\Azure.psd1
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-ChefCapabilities.ps1
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-DotNetFrameworkCapabilities.ps1
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\.NETFramework', value name 'InstallRoot'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found String value: 'C:\Windows\Microsoft.NET\Framework\'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\NET Framework Setup\NDP'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Sub keys:
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT:   'CDF'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT:   'v4'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT:   'v4.0'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\NET Framework Setup\NDP\v4', value name 'Version'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Value not found or is empty.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\NET Framework Setup\NDP\v4', value name ''
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Value not found or is empty.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\NET Framework Setup\NDP\v4'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Sub keys:
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT:   'Client'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT:   'Full'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\NET Framework Setup\NDP\v4\Client', value name 'Version'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found String value: '4.8.10008'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\NET Framework Setup\NDP\v4\Client', value name 'Install'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found Int32 value: '1'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\NET Framework Setup\NDP\v4\Client', value name 'InstallPath'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found String value: 'C:\Windows\Microsoft.NET\Framework\v4.0.30319\'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\NET Framework Setup\NDP\v4\Client', value name 'Release'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found Int32 value: '534296'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: ##vso[agent.capability name=DotNetFramework_4.8.0]C:\Windows\Microsoft.NET\Framework\v4.0.30319
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] Adding 'DotNetFramework_4.8.0': 'C:\Windows\Microsoft.NET\Framework\v4.0.30319'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\NET Framework Setup\NDP\v4\Full', value name 'Version'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found String value: '4.8.10008'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\NET Framework Setup\NDP\v4\Full', value name 'Install'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found Int32 value: '1'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\NET Framework Setup\NDP\v4\Full', value name 'InstallPath'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found String value: 'C:\Windows\Microsoft.NET\Framework\v4.0.30319\'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\NET Framework Setup\NDP\v4\Full', value name 'Release'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found Int32 value: '534296'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: ##vso[agent.capability name=DotNetFramework_4.8.0]C:\Windows\Microsoft.NET\Framework\v4.0.30319
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] Adding 'DotNetFramework_4.8.0': 'C:\Windows\Microsoft.NET\Framework\v4.0.30319'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\NET Framework Setup\NDP\v4.0', value name 'Version'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Value not found or is empty.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\NET Framework Setup\NDP\v4.0', value name ''
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found String value: 'deprecated'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\.NETFramework', value name 'InstallRoot'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found String value: 'C:\Windows\Microsoft.NET\Framework64\'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\NET Framework Setup\NDP'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Sub keys:
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT:   'CDF'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT:   'v4'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT:   'v4.0'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\NET Framework Setup\NDP\v4', value name 'Version'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Value not found or is empty.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\NET Framework Setup\NDP\v4', value name ''
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Value not found or is empty.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\NET Framework Setup\NDP\v4'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Sub keys:
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT:   'Client'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT:   'Full'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\NET Framework Setup\NDP\v4\Client', value name 'Version'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found String value: '4.8.10008'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\NET Framework Setup\NDP\v4\Client', value name 'Install'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found Int32 value: '1'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\NET Framework Setup\NDP\v4\Client', value name 'InstallPath'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found String value: 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\NET Framework Setup\NDP\v4\Client', value name 'Release'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found Int32 value: '534296'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: ##vso[agent.capability name=DotNetFramework_4.8.0_x64]C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] Adding 'DotNetFramework_4.8.0_x64': 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\NET Framework Setup\NDP\v4\Full', value name 'Version'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found String value: '4.8.10008'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\NET Framework Setup\NDP\v4\Full', value name 'Install'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found Int32 value: '1'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\NET Framework Setup\NDP\v4\Full', value name 'InstallPath'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found String value: 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\NET Framework Setup\NDP\v4\Full', value name 'Release'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found Int32 value: '534296'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: ##vso[agent.capability name=DotNetFramework_4.8.0_x64]C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] Adding 'DotNetFramework_4.8.0_x64': 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\NET Framework Setup\NDP\v4.0', value name 'Version'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Value not found or is empty.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\NET Framework Setup\NDP\v4.0', value name ''
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found String value: 'deprecated'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: ##vso[agent.capability name=DotNetFramework]C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] Adding 'DotNetFramework': 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-JavaCapabilities.ps1
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\JavaSoft\Java Runtime Environment\1.6', value name 'JavaHome'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\JavaSoft\Java Runtime Environment\1.7', value name 'JavaHome'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\JavaSoft\Java Runtime Environment\1.8', value name 'JavaHome'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\JavaSoft\Java Runtime Environment\1.6', value name 'JavaHome'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\JavaSoft\Java Runtime Environment\1.7', value name 'JavaHome'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\JavaSoft\Java Runtime Environment\1.8', value name 'JavaHome'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\JavaSoft\Java Runtime Environment'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  java_ + <version> + 
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\JavaSoft\JRE'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  java_ + <version> + 
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\JavaSoft\Java Runtime Environment'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  java_ + <version> + _x64
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\JavaSoft\JRE'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  java_ + <version> + _x64
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\AdoptOpenJDK\JRE'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  java_ + <version> + _x64
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\AdoptOpenJDK\JRE'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  java_ + <version> + _x64
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Eclipse Adoptium\JRE'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  java_ + <version> + _x64
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Eclipse Foundation\JRE'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  java_ + <version> + _x64
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Semeru\JRE'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  java_ + <version> + _x64
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\JavaSoft\Java Development Kit\1.6', value name 'JavaHome'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\JavaSoft\Java Development Kit\1.7', value name 'JavaHome'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\JavaSoft\Java Development Kit\1.8', value name 'JavaHome'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\JavaSoft\Java Development Kit\1.6', value name 'JavaHome'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\JavaSoft\Java Development Kit\1.7', value name 'JavaHome'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\JavaSoft\Java Development Kit\1.8', value name 'JavaHome'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\JavaSoft\Java Development Kit'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  jdk_ + <version> + 
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\JavaSoft\JDK'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  jdk_ + <version> + 
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\JavaSoft\Java Development Kit'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  jdk_ + <version> + _x64
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\JavaSoft\JDK'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  jdk_ + <version> + _x64
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\AdoptOpenJDK\JDK'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  jdk_ + <version> + _x64
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\AdoptOpenJDK\JDK'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  jdk_ + <version> + _x64
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Eclipse Adoptium\JDK'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  jdk_ + <version> + _x64
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Eclipse Foundation\JDK'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  jdk_ + <version> + _x64
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Semeru\JDK'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: An error occured while trying to sort subkeys for capability as versions:  jdk_ + <version> + _x64
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Cannot index into a null array.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-MavenCapabilities.ps1
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: env:JAVA_HOME
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Value not found or empty.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-MSBuildCapabilities.ps1
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\MSBuild\ToolsVersions\2.0', value name 'MSBuildToolsPath'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\MSBuild\ToolsVersions\3.5', value name 'MSBuildToolsPath'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\MSBuild\ToolsVersions\4.0', value name 'MSBuildToolsPath'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Found String value: 'C:\Windows\Microsoft.NET\Framework\v4.0.30319\'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: ##vso[agent.capability name=MSBuild_4.0]C:\Windows\Microsoft.NET\Framework\v4.0.30319\
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] Adding 'MSBuild_4.0': 'C:\Windows\Microsoft.NET\Framework\v4.0.30319\'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\MSBuild\ToolsVersions\12.0', value name 'MSBuildToolsPath'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\MSBuild\ToolsVersions\14.0', value name 'MSBuildToolsPath'
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest Visual Studio 15 setup instance.
+[2026-12-18 10:48:38Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[15.0,16.0)' -latest  -format json
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest BuildTools 15 setup instance.
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[15.0,16.0)' -products Microsoft.VisualStudio.Product.BuildTools -latest  -format json
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest Visual Studio 16 setup instance.
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[16.0,17.0)' -latest  -format json
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest BuildTools 16 setup instance.
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[16.0,17.0)' -products Microsoft.VisualStudio.Product.BuildTools -latest  -format json
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: ##vso[agent.capability name=MSBuild]C:\Windows\Microsoft.NET\Framework\v4.0.30319\
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] Adding 'MSBuild': 'C:\Windows\Microsoft.NET\Framework\v4.0.30319\'
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest Visual Studio 17 setup instance.
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[17.0,18.0)' -latest  -format json
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest BuildTools 17 setup instance.
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[17.0,18.0)' -products Microsoft.VisualStudio.Product.BuildTools -latest  -format json
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: ##vso[agent.capability name=MSBuild]C:\Windows\Microsoft.NET\Framework\v4.0.30319\
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] Adding 'MSBuild': 'C:\Windows\Microsoft.NET\Framework\v4.0.30319\'
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest Visual Studio 18 setup instance.
+[2026-12-18 10:48:39Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[18.0,19.0)' -latest  -format json
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest BuildTools 18 setup instance.
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[18.0,19.0)' -products Microsoft.VisualStudio.Product.BuildTools -latest  -format json
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: ##vso[agent.capability name=MSBuild]C:\Windows\Microsoft.NET\Framework\v4.0.30319\
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] Adding 'MSBuild': 'C:\Windows\Microsoft.NET\Framework\v4.0.30319\'
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\MSBuild\ToolsVersions\2.0', value name 'MSBuildToolsPath'
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\MSBuild\ToolsVersions\3.5', value name 'MSBuildToolsPath'
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\MSBuild\ToolsVersions\4.0', value name 'MSBuildToolsPath'
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Found String value: 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\'
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: ##vso[agent.capability name=MSBuild_4.0_x64]C:\Windows\Microsoft.NET\Framework64\v4.0.30319\
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] Adding 'MSBuild_4.0_x64': 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\'
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\MSBuild\ToolsVersions\12.0', value name 'MSBuildToolsPath'
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\MSBuild\ToolsVersions\14.0', value name 'MSBuildToolsPath'
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest Visual Studio 16 setup instance.
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[16.0,17.0)' -latest  -format json
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest BuildTools 16 setup instance.
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[16.0,17.0)' -products Microsoft.VisualStudio.Product.BuildTools -latest  -format json
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: ##vso[agent.capability name=MSBuild_x64]C:\Windows\Microsoft.NET\Framework64\v4.0.30319\
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] Adding 'MSBuild_x64': 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\'
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest Visual Studio 17 setup instance.
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[17.0,18.0)' -latest  -format json
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest BuildTools 17 setup instance.
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[17.0,18.0)' -products Microsoft.VisualStudio.Product.BuildTools -latest  -format json
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: ##vso[agent.capability name=MSBuild_x64]C:\Windows\Microsoft.NET\Framework64\v4.0.30319\
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] Adding 'MSBuild_x64': 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\'
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest Visual Studio 18 setup instance.
+[2026-12-18 10:48:40Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[18.0,19.0)' -latest  -format json
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest BuildTools 18 setup instance.
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[18.0,19.0)' -products Microsoft.VisualStudio.Product.BuildTools -latest  -format json
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: ##vso[agent.capability name=MSBuild_x64]C:\Windows\Microsoft.NET\Framework64\v4.0.30319\
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] Adding 'MSBuild_x64': 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\'
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-PowerShellCapabilities.ps1
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: ##vso[agent.capability name=PowerShell]5.1.26100.10248
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] Adding 'PowerShell': '5.1.26100.10248'
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-ScvmmAdminConsoleCapabilities.ps1
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\Microsoft System Center Virtual Machine Manager Administrator Console\Setup', value name 'InstallPath'
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\Microsoft System Center Virtual Machine Manager Administrator Console\Setup', value name 'InstallPath'
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-SqlPackageCapabilities.ps1
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\Microsoft SQL Server'
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\Microsoft SQL Server'
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\Microsoft SQL Server\Data-Tier Application Framework'
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\Microsoft SQL Server\Data-Tier Application Framework'
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\VisualStudio'
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Sub keys:
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT:   '14.0'
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT:   '7.1'
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\VisualStudio\14.0', value name 'InstallDir'
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Value not found or is empty.
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\VisualStudio\7.1', value name 'InstallDir'
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Value not found or is empty.
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\VisualStudio'
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Sub keys:
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT:   '14.0'
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry64', key name 'Software\Microsoft\VisualStudio\14.0', value name 'InstallDir'
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Value not found or is empty.
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest Visual Studio 15 setup instance.
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[15.0,16.0)' -latest  -format json
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest BuildTools 15 setup instance.
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[15.0,16.0)' -products Microsoft.VisualStudio.Product.BuildTools -latest  -format json
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest Visual Studio 16 setup instance.
+[2026-12-18 10:48:41Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[16.0,17.0)' -latest  -format json
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest BuildTools 16 setup instance.
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[16.0,17.0)' -products Microsoft.VisualStudio.Product.BuildTools -latest  -format json
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-VisualStudioCapabilities.ps1
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\VisualStudio\10.0', value name 'ShellFolder'
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\VisualStudio\10.0', value name 'InstallDir'
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\VisualStudio\11.0', value name 'ShellFolder'
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\VisualStudio\11.0', value name 'InstallDir'
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\VisualStudio\12.0', value name 'ShellFolder'
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\VisualStudio\14.0', value name 'ShellFolder'
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Value not found or is empty.
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest Visual Studio 15 setup instance.
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[15.0,16.0)' -latest  -format json
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest BuildTools 15 setup instance.
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[15.0,16.0)' -products Microsoft.VisualStudio.Product.BuildTools -latest  -format json
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\VisualStudio\15.0', value name 'ShellFolder'
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest Visual Studio 16 setup instance.
+[2026-12-18 10:48:42Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[16.0,17.0)' -latest  -format json
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest BuildTools 16 setup instance.
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[16.0,17.0)' -products Microsoft.VisualStudio.Product.BuildTools -latest  -format json
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\VisualStudio\16.0', value name 'ShellFolder'
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest Visual Studio 17 setup instance.
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[17.0,18.0)' -latest  -format json
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest BuildTools 17 setup instance.
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[17.0,18.0)' -products Microsoft.VisualStudio.Product.BuildTools -latest  -format json
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\VisualStudio\17.0', value name 'ShellFolder'
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest Visual Studio 18 setup instance.
+[2026-12-18 10:48:43Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[18.0,19.0)' -latest  -format json
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest BuildTools 18 setup instance.
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[18.0,19.0)' -products Microsoft.VisualStudio.Product.BuildTools -latest  -format json
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\VisualStudio\18.0', value name 'ShellFolder'
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-WindowsKitCapabilities.ps1
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\Windows Kits\Installed Roots', value name ''
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-WindowsSdkCapabilities.ps1
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Microsoft\Microsoft SDKs\Windows'
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\Add-XamarinAndroidCapabilities.ps1
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Checking: hive 'LocalMachine', view 'Registry32', key name 'Software\Novell\Mono for Android', value name 'InstalledVersion'
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Key not found.
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest Visual Studio 17 setup instance.
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[17.0,18.0)' -latest  -format json
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest BuildTools 17 setup instance.
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[17.0,18.0)' -products Microsoft.VisualStudio.Product.BuildTools -latest  -format json
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest Visual Studio 16 setup instance.
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[16.0,17.0)' -latest  -format json
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest BuildTools 16 setup instance.
+[2026-12-18 10:48:44Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[16.0,17.0)' -products Microsoft.VisualStudio.Product.BuildTools -latest  -format json
+[2026-12-18 10:48:45Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:45Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:45Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest Visual Studio 15 setup instance.
+[2026-12-18 10:48:45Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[15.0,16.0)' -latest  -format json
+[2026-12-18 10:48:45Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:45Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:45Z INFO PowerShellCapabilitiesProvider] STDOUT: Getting latest BuildTools 15 setup instance.
+[2026-12-18 10:48:45Z INFO PowerShellCapabilitiesProvider] STDOUT: & C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin\powershell\CapabilityHelpers\..\..\..\externals\vswhere\vswhere.exe -version '[15.0,16.0)' -products Microsoft.VisualStudio.Product.BuildTools -latest  -format json
+[2026-12-18 10:48:45Z INFO PowerShellCapabilitiesProvider] STDOUT: []
+[2026-12-18 10:48:45Z INFO PowerShellCapabilitiesProvider] STDOUT: Exit code: 0
+[2026-12-18 10:48:45Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-18 10:48:45Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-18 10:48:45Z INFO ProcessInvokerWrapper] Exited process
+[2026-12-18 10:48:45Z INFO ProcessInvokerWrapper] Finished process and elapsed time 00:00:08.1257670.
+[2026-12-18 10:48:45Z VERB UserCapabilitiesProvider] Entering GetCapabilitiesAsync
+[2026-12-18 10:48:45Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:48:45Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:48:45Z INFO AgentCapabilitiesProvider] Adding 'Agent.Name': 'anrayudu-pool'
+[2026-12-18 10:48:45Z INFO AgentCapabilitiesProvider] Adding 'Agent.OS': 'Windows_NT'
+[2026-12-18 10:48:45Z INFO AgentCapabilitiesProvider] Adding 'Agent.OSArchitecture': 'X64'
+[2026-12-18 10:48:45Z INFO AgentCapabilitiesProvider] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion', value name 'CurrentMajorVersionNumber': '10'
+[2026-12-18 10:48:45Z INFO AgentCapabilitiesProvider] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion', value name 'CurrentMinorVersionNumber': '0'
+[2026-12-18 10:48:45Z INFO AgentCapabilitiesProvider] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion', value name 'CurrentBuildNumber': '26300'
+[2026-12-18 10:48:45Z INFO AgentCapabilitiesProvider] Adding 'Agent.OSVersion': '10.0.26300'
+[2026-12-18 10:48:45Z INFO AgentCapabilitiesProvider] Adding 'Cmd': 'C:\Windows\system32\cmd.exe'
+[2026-12-18 10:48:45Z INFO AgentCapabilitiesProvider] Adding 'InteractiveSession': 'True'
+[2026-12-18 10:48:45Z INFO AgentCapabilitiesProvider] Adding 'Agent.Version': '5.282.0'
+[2026-12-18 10:48:45Z INFO AgentCapabilitiesProvider] Adding 'Agent.ComputerName': 'HR'
+[2026-12-18 10:48:45Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:48:45Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:48:45Z INFO AgentCapabilitiesProvider] Adding 'Agent.HomeDirectory': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:48:45Z INFO MessageListener] Loading Credentials
+[2026-12-18 10:48:45Z INFO ConfigurationStore] HasCredentials()
+[2026-12-18 10:48:45Z INFO ConfigurationStore] stored True
+[2026-12-18 10:48:45Z INFO CredentialManager] GetCredentialProvider
+[2026-12-18 10:48:45Z INFO CredentialManager] Creating type OAuth
+[2026-12-18 10:48:45Z INFO CredentialManager] Creating credential type: OAuth
+[2026-12-18 10:48:45Z VERB CredentialManager] Created credential type
+[2026-12-18 10:48:45Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:45Z INFO Terminal] WRITE LINE: Connecting to the server.
+[2026-12-18 10:48:45Z INFO MessageListener] Attempt to create session.
+[2026-12-18 10:48:45Z INFO MessageListener] Connecting to the Agent Server...
+[2026-12-18 10:48:45Z INFO AgentServer] Establish connection with 100 seconds timeout.
+[2026-12-18 10:48:45Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2026-12-18 10:48:45Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/anadha/_apis/connectionData
+[2026-12-18 10:48:45Z VERB VisualStudioServices] Created OAuth issued token provider instance 64828693 (Bearer)
+[2026-12-18 10:48:46Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Bearer authorization_uri=https://login.microsoftonline.com/985ce651-1760-4d74-94b8-e37b07aa5767, Basic realm="https://tfsprodsbr3.visualstudio.com/", TFS-Federated
+X-TFS-ProcessId: 7dc8ac33-add7-4a6a-a8d5-a69cf94bd87d
+ActivityId: 2a339b2c-3112-4577-8ebe-70d66191abba
+X-TFS-Session: 1510ac07-e244-477d-a043-b68304ac7652
+X-VSS-E2EID: 03ff4ce1-645a-4422-81c8-66be081e055e
+X-VSS-SenderDeploymentId: 0189cb7a-699c-70a7-ea66-12d461ef0b48
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodsbr3.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/anadha/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/anadha/
+X-VSS-ResourceTenant: 985ce651-1760-4d74-94b8-e37b07aa5767
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodsbr2.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fanadha%2F_apis%2FconnectionData%3FconnectOptions%3D0%26lastChangeId%3D127311899%26lastChangeId64%3D127311899&redirect=1&hid=016d8a91-2097-4f46-a7bf-c81f3c05fc31&context=eyJodCI6MiwiaGlkIjoiN2RmYTliYTItZjgzNC00M2MxLWFjOTktZjg1ODBjNTI5NjQ2IiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+X-RateLimit-Cost: 0
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Request-Context: appId=cid-v1:55e5a7bf-8fff-4738-9542-363bfb2b4d4c
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: F0D9902FB492421F9E1B6BD296ABBAF3 Ref B: PNQ241100406034 Ref C: 2026-12-18T10:48:46Z
+Date: Fri, 18 Dec 2026 10:48:46 GMT
+
+[2026-12-18 10:48:46Z VERB VisualStudioServices] Started authentication
+[2026-12-18 10:48:46Z VERB VisualStudioServices] OAuth issued token provider instance 64828693 is acquiring a token
+[2026-12-18 10:48:46Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:46Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:47Z INFO VisualStudioServices] AAD Correlation ID for this token request: Unknown
+[2026-12-18 10:48:47Z VERB VisualStudioServices] OAuth issued token provider instance 64828693 acquired new token instance 10104599
+[2026-12-18 10:48:47Z VERB VisualStudioServices] Finished authentication
+[2026-12-18 10:48:48Z VERB VisualStudioServices] OAuth issued token provider instance 64828693 validated token instance 10104599
+[2026-12-18 10:48:48Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/anadha/_apis/connectionData with status code 200
+[2026-12-18 10:48:48Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2026-12-18 10:48:48Z INFO AgentServer] Establish connection with 100 seconds timeout.
+[2026-12-18 10:48:48Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2026-12-18 10:48:48Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/anadha/_apis/connectionData
+[2026-12-18 10:48:48Z INFO AgentServer] Establish connection with 60 seconds timeout.
+[2026-12-18 10:48:48Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2026-12-18 10:48:48Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/anadha/_apis/connectionData
+[2026-12-18 10:48:49Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/anadha/_apis/connectionData with status code 200
+[2026-12-18 10:48:49Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2026-12-18 10:48:49Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/anadha/_apis/connectionData with status code 200
+[2026-12-18 10:48:49Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2026-12-18 10:48:49Z INFO MessageListener] VssConnection created
+[2026-12-18 10:48:49Z VERB VisualStudioServices] Started POST request to https://dev.azure.com/anadha/_apis/distributedtask/pools/1/sessions
+[2026-12-18 10:48:50Z VERB VisualStudioServices] Finished POST request to https://dev.azure.com/anadha/_apis/distributedtask/pools/1/sessions with status code 200
+[2026-12-18 10:48:50Z INFO MessageListener] Session created.
+[2026-12-18 10:48:50Z INFO Agent] Session created successfully - agent is now listening for jobs
+[2026-12-18 10:48:50Z INFO Agent] Initializing runtime features from feature flags
+[2026-12-18 10:48:50Z VERB Agent] GetFeatureFlagAsync
+[2026-12-18 10:48:50Z INFO ConfigurationStore] HasCredentials()
+[2026-12-18 10:48:50Z INFO ConfigurationStore] stored True
+[2026-12-18 10:48:50Z INFO CredentialManager] GetCredentialProvider
+[2026-12-18 10:48:50Z INFO CredentialManager] Creating type OAuth
+[2026-12-18 10:48:50Z INFO CredentialManager] Creating credential type: OAuth
+[2026-12-18 10:48:50Z VERB CredentialManager] Created credential type
+[2026-12-18 10:48:50Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:50Z INFO ConfigurationManager] LoadSettings
+[2026-12-18 10:48:50Z INFO ConfigurationStore] IsConfigured()
+[2026-12-18 10:48:50Z INFO ConfigurationStore] IsConfigured: True
+[2026-12-18 10:48:50Z INFO ConfigurationManager] Is configured: True
+[2026-12-18 10:48:50Z INFO ConfigurationManager] Settings Loaded
+[2026-12-18 10:48:50Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/anadha/_apis/FeatureFlags/DistributedTask.Agent.UseEnhancedLogging
+[2026-12-18 10:48:50Z VERB VisualStudioServices] Created OAuth issued token provider instance 46228029 (Bearer)
+[2026-12-18 10:48:50Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Bearer authorization_uri=https://login.microsoftonline.com/985ce651-1760-4d74-94b8-e37b07aa5767, Basic realm="https://tfsprodsbr3.visualstudio.com/", TFS-Federated
+X-TFS-ProcessId: 7dc8ac33-add7-4a6a-a8d5-a69cf94bd87d
+ActivityId: 2a339a8d-3112-4577-8ebe-70d66191abba
+X-TFS-Session: 1510ac07-e244-477d-a043-b68304ac7652
+X-VSS-E2EID: 8144bde1-80c5-48f4-8b24-f52dda717dcf
+X-VSS-SenderDeploymentId: 0189cb7a-699c-70a7-ea66-12d461ef0b48
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodsbr3.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/anadha/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/anadha/
+X-VSS-ResourceTenant: 985ce651-1760-4d74-94b8-e37b07aa5767
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodsbr2.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fanadha%2F_apis%2FFeatureFlags%2FDistributedTask.Agent.UseEnhancedLogging%3FcheckFeatureExists%3DFalse&redirect=1&hid=016d8a91-2097-4f46-a7bf-c81f3c05fc31&context=eyJodCI6MiwiaGlkIjoiN2RmYTliYTItZjgzNC00M2MxLWFjOTktZjg1ODBjNTI5NjQ2IiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+X-RateLimit-Cost: 0
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Request-Context: appId=cid-v1:55e5a7bf-8fff-4738-9542-363bfb2b4d4c
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: AF7D95FD94DA4E21B525D9B90E0D3508 Ref B: PNQ231110909036 Ref C: 2026-12-18T10:48:50Z
+Date: Fri, 18 Dec 2026 10:48:50 GMT
+
+[2026-12-18 10:48:50Z VERB VisualStudioServices] Started authentication
+[2026-12-18 10:48:50Z VERB VisualStudioServices] OAuth issued token provider instance 46228029 is acquiring a token
+[2026-12-18 10:48:50Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:50Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:53Z INFO VisualStudioServices] AAD Correlation ID for this token request: Unknown
+[2026-12-18 10:48:53Z VERB VisualStudioServices] OAuth issued token provider instance 46228029 acquired new token instance 49129953
+[2026-12-18 10:48:53Z VERB VisualStudioServices] Finished authentication
+[2026-12-18 10:48:53Z WARN VisualStudioServices] Retrieving an AAD auth token took a long time (2.3882331 seconds)
+[2026-12-18 10:48:53Z VERB VisualStudioServices] OAuth issued token provider instance 46228029 validated token instance 49129953
+[2026-12-18 10:48:53Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/anadha/_apis/FeatureFlags/DistributedTask.Agent.UseEnhancedLogging with status code 200
+[2026-12-18 10:48:53Z VERB Agent] GetFeatureFlagAsync
+[2026-12-18 10:48:53Z INFO ConfigurationStore] HasCredentials()
+[2026-12-18 10:48:53Z INFO ConfigurationStore] stored True
+[2026-12-18 10:48:53Z INFO CredentialManager] GetCredentialProvider
+[2026-12-18 10:48:53Z INFO CredentialManager] Creating type OAuth
+[2026-12-18 10:48:53Z INFO CredentialManager] Creating credential type: OAuth
+[2026-12-18 10:48:53Z VERB CredentialManager] Created credential type
+[2026-12-18 10:48:53Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:53Z INFO ConfigurationManager] LoadSettings
+[2026-12-18 10:48:53Z INFO ConfigurationStore] IsConfigured()
+[2026-12-18 10:48:53Z INFO ConfigurationStore] IsConfigured: True
+[2026-12-18 10:48:53Z INFO ConfigurationManager] Is configured: True
+[2026-12-18 10:48:53Z INFO ConfigurationManager] Settings Loaded
+[2026-12-18 10:48:53Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/anadha/_apis/FeatureFlags/DistributedTask.Agent.EnhancedWorkerCrashHandling
+[2026-12-18 10:48:53Z VERB VisualStudioServices] Created OAuth issued token provider instance 10675717 (Bearer)
+[2026-12-18 10:48:54Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Bearer authorization_uri=https://login.microsoftonline.com/985ce651-1760-4d74-94b8-e37b07aa5767, Basic realm="https://tfsprodsbr3.visualstudio.com/", TFS-Federated
+X-TFS-ProcessId: ed99cd0f-e2c8-4f31-b12d-838f63150d9a
+ActivityId: 2bdc0221-787b-49a9-adcd-4b93f425531a
+X-TFS-Session: 1510ac07-e244-477d-a043-b68304ac7652
+X-VSS-E2EID: 54408457-8014-417b-9a99-aebf89d5cb41
+X-VSS-SenderDeploymentId: 0189cb7a-699c-70a7-ea66-12d461ef0b48
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodsbr3.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/anadha/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/anadha/
+X-VSS-ResourceTenant: 985ce651-1760-4d74-94b8-e37b07aa5767
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodsbr2.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fanadha%2F_apis%2FFeatureFlags%2FDistributedTask.Agent.EnhancedWorkerCrashHandling%3FcheckFeatureExists%3DFalse&redirect=1&hid=016d8a91-2097-4f46-a7bf-c81f3c05fc31&context=eyJodCI6MiwiaGlkIjoiN2RmYTliYTItZjgzNC00M2MxLWFjOTktZjg1ODBjNTI5NjQ2IiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+X-RateLimit-Cost: 0
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Request-Context: appId=cid-v1:55e5a7bf-8fff-4738-9542-363bfb2b4d4c
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: 83EA7B417FAE4C96A732E041333026E8 Ref B: PNQ231110906052 Ref C: 2026-12-18T10:48:53Z
+Date: Fri, 18 Dec 2026 10:48:54 GMT
+
+[2026-12-18 10:48:54Z VERB VisualStudioServices] Started authentication
+[2026-12-18 10:48:54Z VERB VisualStudioServices] OAuth issued token provider instance 10675717 is acquiring a token
+[2026-12-18 10:48:54Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:54Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:56Z INFO VisualStudioServices] AAD Correlation ID for this token request: Unknown
+[2026-12-18 10:48:56Z VERB VisualStudioServices] OAuth issued token provider instance 10675717 acquired new token instance 9144789
+[2026-12-18 10:48:56Z VERB VisualStudioServices] Finished authentication
+[2026-12-18 10:48:56Z VERB VisualStudioServices] OAuth issued token provider instance 10675717 validated token instance 9144789
+[2026-12-18 10:48:56Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/anadha/_apis/FeatureFlags/DistributedTask.Agent.EnhancedWorkerCrashHandling with status code 200
+[2026-12-18 10:48:56Z INFO Agent] Enhanced logging feature flag is enabled
+[2026-12-18 10:48:56Z VERB Agent] [GetFeatureFlagAsync] GetFeatureFlagAsync
+[2026-12-18 10:48:56Z INFO ConfigurationStore] [HasCredentials] HasCredentials()
+[2026-12-18 10:48:56Z INFO ConfigurationStore] [HasCredentials] stored True
+[2026-12-18 10:48:56Z INFO CredentialManager] [GetCredentialProvider] GetCredentialProvider
+[2026-12-18 10:48:56Z INFO CredentialManager] [GetCredentialProvider] Creating type OAuth
+[2026-12-18 10:48:56Z INFO CredentialManager] [GetCredentialProvider] Creating credential type: OAuth
+[2026-12-18 10:48:56Z VERB CredentialManager] [GetCredentialProvider] Created credential type
+[2026-12-18 10:48:56Z INFO RSAEncryptedFileKeyManager] [GetKeyFromFile] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:56Z INFO ConfigurationManager] [LoadSettings] LoadSettings
+[2026-12-18 10:48:56Z INFO ConfigurationStore] [IsConfigured] IsConfigured()
+[2026-12-18 10:48:56Z INFO ConfigurationStore] [IsConfigured] IsConfigured: True
+[2026-12-18 10:48:56Z INFO ConfigurationManager] [IsConfigured] Is configured: True
+[2026-12-18 10:48:56Z INFO ConfigurationManager] [LoadSettings] Settings Loaded
+[2026-12-18 10:48:56Z VERB VisualStudioServices] [OnEventWritten] Started GET request to https://dev.azure.com/anadha/_apis/FeatureFlags/DistributedTask.Agent.EnableProgressiveRetryBackoff
+[2026-12-18 10:48:56Z VERB VisualStudioServices] [OnEventWritten] Created OAuth issued token provider instance 27293151 (Bearer)
+[2026-12-18 10:48:57Z WARN VisualStudioServices] [OnEventWritten] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Bearer authorization_uri=https://login.microsoftonline.com/985ce651-1760-4d74-94b8-e37b07aa5767, Basic realm="https://tfsprodsbr3.visualstudio.com/", TFS-Federated
+X-TFS-ProcessId: ed99cd0f-e2c8-4f31-b12d-838f63150d9a
+ActivityId: 2bdc01be-787b-49a9-adcd-4b93f425531a
+X-TFS-Session: 1510ac07-e244-477d-a043-b68304ac7652
+X-VSS-E2EID: 21c6bf77-d339-4685-a509-0bae72dd48e0
+X-VSS-SenderDeploymentId: 0189cb7a-699c-70a7-ea66-12d461ef0b48
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodsbr3.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/anadha/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/anadha/
+X-VSS-ResourceTenant: 985ce651-1760-4d74-94b8-e37b07aa5767
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodsbr2.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fanadha%2F_apis%2FFeatureFlags%2FDistributedTask.Agent.EnableProgressiveRetryBackoff%3FcheckFeatureExists%3DFalse&redirect=1&hid=016d8a91-2097-4f46-a7bf-c81f3c05fc31&context=eyJodCI6MiwiaGlkIjoiN2RmYTliYTItZjgzNC00M2MxLWFjOTktZjg1ODBjNTI5NjQ2IiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+X-RateLimit-Cost: 0
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Request-Context: appId=cid-v1:55e5a7bf-8fff-4738-9542-363bfb2b4d4c
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: 452EED42C95A4E828061755D0ED9AC87 Ref B: PNQ231110908023 Ref C: 2026-12-18T10:48:56Z
+Date: Fri, 18 Dec 2026 10:48:56 GMT
+[2026-12-18 10:48:57Z VERB VisualStudioServices] [OnEventWritten] Started authentication
+[2026-12-18 10:48:57Z VERB VisualStudioServices] [OnEventWritten] OAuth issued token provider instance 27293151 is acquiring a token
+[2026-12-18 10:48:57Z INFO RSAEncryptedFileKeyManager] [GetKeyFromFile] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:57Z INFO RSAEncryptedFileKeyManager] [GetKeyFromFile] Loading RSA key parameters from file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:48:59Z INFO VisualStudioServices] [OnEventWritten] AAD Correlation ID for this token request: Unknown
+[2026-12-18 10:48:59Z VERB VisualStudioServices] [OnEventWritten] OAuth issued token provider instance 27293151 acquired new token instance 11240144
+[2026-12-18 10:48:59Z VERB VisualStudioServices] [OnEventWritten] Finished authentication
+[2026-12-18 10:48:59Z WARN VisualStudioServices] [OnEventWritten] Retrieving an AAD auth token took a long time (2.6286833 seconds)
+[2026-12-18 10:49:00Z VERB VisualStudioServices] [OnEventWritten] OAuth issued token provider instance 27293151 validated token instance 11240144
+[2026-12-18 10:49:00Z VERB VisualStudioServices] [OnEventWritten] Finished GET request to https://dev.azure.com/anadha/_apis/FeatureFlags/DistributedTask.Agent.EnableProgressiveRetryBackoff with status code 200
+[2026-12-18 10:49:00Z INFO Agent] [InitializeRuntimeFeatures] Progressive backoff feature flag is disabled
+[2026-12-18 10:49:00Z INFO Agent] [InitializeRuntimeFeatures] Enhanced worker crash handling feature flag is enabled
+[2026-12-18 10:49:00Z INFO Agent] [InitializeRuntimeFeatures] Runtime features initialization completed successfully
+[2026-12-18 10:49:00Z INFO Terminal] [WriteLine] WRITE LINE: 2026-12-18 10:49:00Z: Listening for Jobs
+[2026-12-18 10:49:00Z INFO Agent] [RunAsync] Initializing job notification service for real-time updates
+[2026-12-18 10:49:00Z VERB JobNotification] [Initialize] Entering Initialize
+[2026-12-18 10:49:00Z VERB JobDispatcher] [Initialize] Entering Initialize
+[2026-12-18 10:49:00Z INFO JobDispatcher] [Initialize] JobDispatcher initialized - agent/worker IPC timeout: 30 seconds
+[2026-12-18 10:49:00Z INFO MessageListener] [KeepAlive] Progressive backoff knob value: False
+[2026-12-18 10:49:00Z VERB VisualStudioServices] [OnEventWritten] Started GET request to https://dev.azure.com/anadha/_apis/distributedtask/pools/1/messages
+[2026-12-18 10:49:00Z INFO Agent] [RunAsync] Starting message processing loop - agent ready to receive jobs
+[2026-12-18 10:49:00Z INFO Agent] [RunAsync] Next message wait initiated - Agent ready to receive next message from server
+[2026-12-18 10:49:00Z VERB MessageListener] [GetNextMessageAsync] Entering GetNextMessageAsync
+[2026-12-18 10:49:00Z INFO MessageListener] [GetNextMessageAsync] Progressive backoff knob value: False
+[2026-12-18 10:49:00Z VERB VisualStudioServices] [OnEventWritten] Started GET request to https://dev.azure.com/anadha/_apis/distributedtask/pools/1/messages
+[2026-12-18 10:49:50Z VERB VisualStudioServices] [OnEventWritten] Finished GET request to https://dev.azure.com/anadha/_apis/distributedtask/pools/1/messages with status code 202
+[2026-12-18 10:49:50Z INFO MessageListener] [KeepAlive] Sent GetAgentMessage to keep alive agent 13, session '69ce9476-8bc5-4c0c-9e59-cc4d9afc6ce4'.
+[2026-12-18 10:49:51Z VERB VisualStudioServices] [OnEventWritten] Finished GET request to https://dev.azure.com/anadha/_apis/distributedtask/pools/1/messages with status code 202
+[2026-12-18 10:49:51Z VERB MessageListener] [GetNextMessageAsync] No message retrieved from session '69ce9476-8bc5-4c0c-9e59-cc4d9afc6ce4'.
+[2026-12-18 10:49:51Z INFO MessageListener] [GetNextMessageAsync] Sleeping for 12.262 seconds before retrying.
+[2026-12-18 10:50:03Z VERB VisualStudioServices] [OnEventWritten] Started GET request to https://dev.azure.com/anadha/_apis/distributedtask/pools/1/messages
+[2026-12-18 10:50:20Z VERB VisualStudioServices] [OnEventWritten] Started GET request to https://dev.azure.com/anadha/_apis/distributedtask/pools/1/messages
+[2026-12-18 10:50:54Z VERB VisualStudioServices] [OnEventWritten] Finished GET request to https://dev.azure.com/anadha/_apis/distributedtask/pools/1/messages with status code 202
+[2026-12-18 10:50:54Z VERB MessageListener] [GetNextMessageAsync] No message retrieved from session '69ce9476-8bc5-4c0c-9e59-cc4d9afc6ce4'.
+[2026-12-18 10:50:54Z INFO MessageListener] [GetNextMessageAsync] Sleeping for 12.054 seconds before retrying.

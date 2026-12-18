@@ -1,0 +1,241 @@
+﻿[2026-12-18 10:54:51Z INFO HostContext] HTTP Trace Environment Variable: ''
+[2026-12-18 10:54:51Z INFO HostContext] HTTP trace not enabled - environment variable not set or false
+[2026-12-18 10:54:51Z VERB AgentProcess] Entering MainAsync
+[2026-12-18 10:54:51Z INFO AgentProcess] Agent package win-x64.
+[2026-12-18 10:54:51Z INFO AgentProcess] Running on Windows (X64).
+[2026-12-18 10:54:51Z INFO AgentProcess] RuntimeInformation: Microsoft Windows 10.0.26300.
+[2026-12-18 10:54:51Z VERB Terminal] Entering Initialize
+[2026-12-18 10:54:51Z INFO AgentProcess] Version: 5.282.0
+[2026-12-18 10:54:51Z INFO AgentProcess] Commit: f183ada4d3c772515f58fbec943591be4ebdea97
+[2026-12-18 10:54:51Z INFO AgentProcess] Culture: en-IN
+[2026-12-18 10:54:51Z INFO AgentProcess] UI Culture: en-US
+[2026-12-18 10:54:51Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:54:51Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:54:51Z INFO AgentProcess] Validating directory permissions for: 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:54:51Z VERB AgentProcess] Configuring Windows-specific settings and validating prerequisites
+[2026-12-18 10:54:51Z VERB PowerShellExeUtil] Entering Initialize
+[2026-12-18 10:54:51Z VERB PowerShellExeUtil] Entering GetPath
+[2026-12-18 10:54:51Z VERB PowerShellExeUtil] Candidate generation: '1'
+[2026-12-18 10:54:51Z VERB PowerShellExeUtil] Candidate generation: '3'
+[2026-12-18 10:54:51Z INFO PowerShellExeUtil] Generation: '1'
+[2026-12-18 10:54:51Z INFO PowerShellExeUtil] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\PowerShell\1\PowerShellEngine', value name 'PowerShellVersion' is null.
+[2026-12-18 10:54:51Z INFO PowerShellExeUtil] Unable to determine the Powershell engine version.  Possibly Powershell is not installed.
+[2026-12-18 10:54:51Z INFO PowerShellExeUtil] Generation: '3'
+[2026-12-18 10:54:51Z INFO PowerShellExeUtil] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\PowerShell\3\PowerShellEngine', value name 'PowerShellVersion': '5.1.26100.9818'
+[2026-12-18 10:54:51Z INFO PowerShellExeUtil] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\PowerShell\3\PowerShellEngine', value name 'ApplicationBase': 'C:\Windows\System32\WindowsPowerShell\v1.0'
+[2026-12-18 10:54:51Z INFO AgentProcess] PowerShell validation successful - compatible version found
+[2026-12-18 10:54:51Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\.NETFramework', value name 'InstallRoot': 'C:\Windows\Microsoft.NET\Framework64\'
+[2026-12-18 10:54:51Z INFO AgentProcess] Key name 'SOFTWARE\Microsoft\NET Framework Setup\NDP' contains sub keys:
+[2026-12-18 10:54:51Z INFO AgentProcess]  'CDF'
+[2026-12-18 10:54:51Z INFO AgentProcess]  'v4'
+[2026-12-18 10:54:51Z INFO AgentProcess]  'v4.0'
+[2026-12-18 10:54:51Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4', value name 'Version' is null.
+[2026-12-18 10:54:51Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4', value name '' is null.
+[2026-12-18 10:54:51Z INFO AgentProcess] Key name 'SOFTWARE\Microsoft\NET Framework Setup\NDP\v4' contains sub keys:
+[2026-12-18 10:54:51Z INFO AgentProcess]  'Client'
+[2026-12-18 10:54:51Z INFO AgentProcess]  'Full'
+[2026-12-18 10:54:51Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Client', value name 'Version': '4.8.10008'
+[2026-12-18 10:54:51Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Client', value name 'Install': '1'
+[2026-12-18 10:54:51Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Client', value name 'InstallPath': 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\'
+[2026-12-18 10:54:51Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Client', value name 'Release': '534296'
+[2026-12-18 10:54:51Z INFO AgentProcess] Type is System.Int32
+[2026-12-18 10:54:51Z INFO AgentProcess] Interpreted version: 4.7.0
+[2026-12-18 10:54:51Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Full', value name 'Version': '4.8.10008'
+[2026-12-18 10:54:51Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Full', value name 'Install': '1'
+[2026-12-18 10:54:51Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Full', value name 'InstallPath': 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\'
+[2026-12-18 10:54:51Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Full', value name 'Release': '534296'
+[2026-12-18 10:54:51Z INFO AgentProcess] Type is System.Int32
+[2026-12-18 10:54:51Z INFO AgentProcess] Interpreted version: 4.7.0
+[2026-12-18 10:54:51Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4.0', value name 'Version' is null.
+[2026-12-18 10:54:51Z INFO AgentProcess] Key name 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4.0', value name '': 'deprecated'
+[2026-12-18 10:54:51Z INFO AgentProcess] Found 2 versions:
+[2026-12-18 10:54:51Z INFO AgentProcess]  4.7.0
+[2026-12-18 10:54:51Z INFO AgentProcess]  4.7.0
+[2026-12-18 10:54:51Z INFO AgentProcess] Testing for min NET Framework version: '4.5'
+[2026-12-18 10:54:51Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:54:51Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:54:51Z VERB PromptManager] Entering Initialize
+[2026-12-18 10:54:52Z INFO HostContext] Setting up value for origin: Remove.Password
+[2026-12-18 10:54:52Z INFO HostContext] Value is empty.
+[2026-12-18 10:54:52Z INFO HostContext] Setting up value for origin: Remove.Token
+[2026-12-18 10:54:52Z INFO HostContext] Value is empty.
+[2026-12-18 10:54:52Z INFO HostContext] Setting up value for origin: Remove.TenantId
+[2026-12-18 10:54:52Z INFO HostContext] Value is empty.
+[2026-12-18 10:54:52Z INFO HostContext] Setting up value for origin: Remove.ClientId
+[2026-12-18 10:54:52Z INFO HostContext] Value is empty.
+[2026-12-18 10:54:52Z INFO HostContext] Setting up value for origin: Remove.ClientSecret
+[2026-12-18 10:54:52Z INFO HostContext] Value is empty.
+[2026-12-18 10:54:52Z INFO CommandSettings] Remove {
+  "Auth": null,
+  "LaunchBrowser": false,
+  "Password": null,
+  "Token": null,
+  "Unattended": false,
+  "UserName": null,
+  "ClientId": null,
+  "TenantId": null,
+  "ClientSecret": null,
+  "Help": false,
+  "Version": false
+}
+[2026-12-18 10:54:52Z INFO AgentProcess] Command line arguments parsed successfully - ready for command execution
+[2026-12-18 10:54:52Z VERB Agent] Entering Initialize
+[2026-12-18 10:54:52Z VERB AgentProcess] Delegating command execution to Agent service
+[2026-12-18 10:54:52Z VERB Agent] Entering ExecuteCommand
+[2026-12-18 10:54:52Z VERB Agent] Initializing core services...
+[2026-12-18 10:54:52Z VERB VstsAgentWebProxy] Entering Initialize
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:54:52Z INFO HostContext] Well known config file 'Proxy': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.proxy'
+[2026-12-18 10:54:52Z VERB VstsAgentWebProxy] Proxy address: 
+[2026-12-18 10:54:52Z INFO VstsAgentWebProxy] No proxy setting found.
+[2026-12-18 10:54:52Z VERB AgentCertificateManager] Entering Initialize
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:54:52Z INFO HostContext] Well known config file 'Certificates': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.certificates'
+[2026-12-18 10:54:52Z INFO AgentCertificateManager] No certificate setting found.
+[2026-12-18 10:54:52Z VERB ConfigurationManager] Entering Initialize
+[2026-12-18 10:54:52Z VERB ConfigurationManager] Creating _store
+[2026-12-18 10:54:52Z VERB ConfigurationStore] Entering Initialize
+[2026-12-18 10:54:52Z INFO ConfigurationStore] currentAssemblyLocation: {0}
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:54:52Z INFO ConfigurationStore] binPath: {0}
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:54:52Z INFO ConfigurationStore] RootFolder: {0}
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:54:52Z INFO HostContext] Well known config file 'Agent': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.agent'
+[2026-12-18 10:54:52Z INFO ConfigurationStore] ConfigFilePath: {0}
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:54:52Z INFO HostContext] Well known config file 'Credentials': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials'
+[2026-12-18 10:54:52Z INFO ConfigurationStore] CredFilePath: {0}
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:54:52Z INFO HostContext] Well known config file 'Service': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.service'
+[2026-12-18 10:54:52Z INFO ConfigurationStore] ServiceConfigFilePath: {0}
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:54:52Z INFO HostContext] Well known config file 'Autologon': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.autologon'
+[2026-12-18 10:54:52Z INFO ConfigurationStore] AutoLogonSettingsFilePath: {0}
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:54:52Z INFO HostContext] Well known config file 'Options': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.options'
+[2026-12-18 10:54:52Z INFO ConfigurationStore] RuntimeOptionsFilePath: {0}
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:54:52Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:54:52Z INFO HostContext] Well known config file 'SetupInfo': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.setup_info'
+[2026-12-18 10:54:52Z INFO ConfigurationStore] SetupInfoFilePath: {0}
+[2026-12-18 10:54:52Z VERB ConfigurationManager] store created
+[2026-12-18 10:54:52Z VERB LocationServer] Entering Initialize
+[2026-12-18 10:54:52Z INFO ConfigurationStore] IsServiceConfigured()
+[2026-12-18 10:54:52Z INFO ConfigurationStore] IsServiceConfigured: False
+[2026-12-18 10:54:52Z VERB ConfigurationStore] Entering IsAutoLogonConfigured
+[2026-12-18 10:54:52Z INFO ConfigurationStore] IsAutoLogonConfigured: False
+[2026-12-18 10:54:52Z INFO ConfigurationManager] AutoLogon was not configured on the agent.
+[2026-12-18 10:54:52Z INFO Terminal] WRITE LINE: Removing agent from the server
+[2026-12-18 10:54:52Z INFO ConfigurationStore] IsConfigured()
+[2026-12-18 10:54:52Z INFO ConfigurationStore] IsConfigured: True
+[2026-12-18 10:54:52Z INFO ConfigurationStore] HasCredentials()
+[2026-12-18 10:54:52Z INFO ConfigurationStore] stored True
+[2026-12-18 10:54:52Z INFO ConfigurationStore] Read setting file: 171 chars
+[2026-12-18 10:54:52Z VERB CredentialManager] Entering Initialize
+[2026-12-18 10:54:52Z INFO ConfigurationManager] GetCredentialProvider
+[2026-12-18 10:54:52Z INFO CommandSettings] Arg 'auth': ''
+[2026-12-18 10:54:52Z INFO CommandSettings] Flag 'unattended': 'False'
+[2026-12-18 10:54:52Z INFO PromptManager] ReadValue
+[2026-12-18 10:54:52Z INFO Terminal] WRITE: Enter authentication type (press enter for PAT) > 
+[2026-12-18 10:54:52Z INFO Terminal] READ LINE
+[2026-12-18 10:55:09Z INFO Terminal] Read value: ''
+[2026-12-18 10:55:09Z INFO PromptManager] Falling back to the default: 'PAT'
+[2026-12-18 10:55:09Z INFO ConfigurationManager] Creating credential for auth: PAT
+[2026-12-18 10:55:09Z INFO CredentialManager] GetCredentialProvider
+[2026-12-18 10:55:09Z INFO CredentialManager] Creating type PAT
+[2026-12-18 10:55:09Z INFO CredentialManager] Creating credential type: PAT
+[2026-12-18 10:55:09Z VERB CredentialManager] Created credential type
+[2026-12-18 10:55:09Z INFO PersonalAccessToken] EnsureCredential
+[2026-12-18 10:55:09Z INFO CommandSettings] Arg 'token': ''
+[2026-12-18 10:55:09Z INFO CommandSettings] Flag 'unattended': 'False'
+[2026-12-18 10:55:09Z INFO PromptManager] ReadValue
+[2026-12-18 10:55:09Z INFO Terminal] WRITE: Enter personal access token > 
+[2026-12-18 10:55:09Z INFO Terminal] READ SECRET
+[2026-12-18 10:58:37Z INFO HostContext] Setting up value for origin: Terminal.ReadSecret
+[2026-12-18 10:58:37Z INFO Terminal] Read value: '***'
+[2026-12-18 10:58:37Z INFO ConfigurationManager] cred retrieved
+[2026-12-18 10:58:37Z INFO ConfigurationManager] Agent configured for deploymentGroup : False
+[2026-12-18 10:58:37Z VERB ExtensionManager] Entering Initialize
+[2026-12-18 10:58:37Z INFO ExtensionManager] Getting extensions for interface: '{0}'
+[2026-12-18 10:58:37Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Listener.Configuration.BuildReleasesAgentConfigProvider, Agent.Listener
+[2026-12-18 10:58:37Z VERB BuildReleasesAgentConfigProvider] Entering Initialize
+[2026-12-18 10:58:37Z VERB AgentServer] Entering Initialize
+[2026-12-18 10:58:37Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Listener.Configuration.DeploymentGroupAgentConfigProvider, Agent.Listener
+[2026-12-18 10:58:37Z VERB DeploymentGroupAgentConfigProvider] Entering Initialize
+[2026-12-18 10:58:37Z VERB DeploymentGroupServer] Entering Initialize
+[2026-12-18 10:58:37Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Listener.Configuration.SharedDeploymentAgentConfigProvider, Agent.Listener
+[2026-12-18 10:58:37Z VERB SharedDeploymentAgentConfigProvider] Entering Initialize
+[2026-12-18 10:58:37Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Listener.Configuration.EnvironmentVMResourceConfigProvider, Agent.Listener
+[2026-12-18 10:58:37Z VERB EnvironmentVMResourceConfigProvider] Entering Initialize
+[2026-12-18 10:58:37Z VERB EnvironmentsServer] Entering Initialize
+[2026-12-18 10:58:37Z INFO PersonalAccessToken] GetVssCredentials
+[2026-12-18 10:58:37Z INFO PersonalAccessToken] token retrieved: 84 chars
+[2026-12-18 10:58:37Z INFO PersonalAccessToken] cred created
+[2026-12-18 10:58:37Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2026-12-18 10:58:37Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/anadha/_apis/connectionData
+[2026-12-18 10:58:37Z VERB VisualStudioServices] Created Basic issued token provider instance 27257214 (Basic)
+[2026-12-18 10:58:38Z VERB VisualStudioServices] Basic issued token provider instance 27257214 validated token instance 17383629
+[2026-12-18 10:58:38Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/anadha/_apis/connectionData with status code 200
+[2026-12-18 10:58:38Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2026-12-18 10:58:38Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2026-12-18 10:58:38Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/anadha/_apis/connectionData
+[2026-12-18 10:58:39Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/anadha/_apis/connectionData with status code 200
+[2026-12-18 10:58:39Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2026-12-18 10:58:39Z INFO PersonalAccessToken] GetVssCredentials
+[2026-12-18 10:58:39Z INFO PersonalAccessToken] token retrieved: 84 chars
+[2026-12-18 10:58:39Z INFO PersonalAccessToken] cred created
+[2026-12-18 10:58:39Z INFO Terminal] WRITE LINE: Connecting to server ...
+[2026-12-18 10:58:39Z INFO AgentServer] Establish connection with 100 seconds timeout.
+[2026-12-18 10:58:39Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2026-12-18 10:58:39Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/anadha/_apis/connectionData
+[2026-12-18 10:58:39Z VERB VisualStudioServices] Created Basic issued token provider instance 46458550 (Basic)
+[2026-12-18 10:58:39Z VERB VisualStudioServices] Basic issued token provider instance 46458550 validated token instance 51182882
+[2026-12-18 10:58:39Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/anadha/_apis/connectionData with status code 200
+[2026-12-18 10:58:39Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2026-12-18 10:58:39Z INFO AgentServer] Establish connection with 100 seconds timeout.
+[2026-12-18 10:58:40Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2026-12-18 10:58:40Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/anadha/_apis/connectionData
+[2026-12-18 10:58:40Z INFO AgentServer] Establish connection with 60 seconds timeout.
+[2026-12-18 10:58:40Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2026-12-18 10:58:40Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/anadha/_apis/connectionData
+[2026-12-18 10:58:41Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/anadha/_apis/connectionData with status code 200
+[2026-12-18 10:58:41Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/anadha/_apis/connectionData with status code 200
+[2026-12-18 10:58:41Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2026-12-18 10:58:41Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2026-12-18 10:58:41Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/anadha/_apis/distributedtask/pools/1/agents
+[2026-12-18 10:58:42Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/anadha/_apis/distributedtask/pools/1/agents with status code 200
+[2026-12-18 10:58:42Z VERB BuildReleasesAgentConfigProvider] Returns 1 agents
+[2026-12-18 10:58:42Z VERB VisualStudioServices] Started DELETE request to https://dev.azure.com/anadha/_apis/distributedtask/pools/1/agents/13
+[2026-12-18 10:58:42Z VERB VisualStudioServices] Finished DELETE request to https://dev.azure.com/anadha/_apis/distributedtask/pools/1/agents/13 with status code 204
+[2026-12-18 10:58:42Z INFO Terminal] WRITE LINE: Succeeded: Removing agent from the server
+[2026-12-18 10:58:42Z INFO Terminal] WRITE LINE: Removing .credentials
+[2026-12-18 10:58:42Z VERB RSAEncryptedFileKeyManager] Entering Initialize
+[2026-12-18 10:58:42Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:58:42Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:58:42Z INFO HostContext] Well known config file 'RSACredentials': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams'
+[2026-12-18 10:58:42Z INFO RSAEncryptedFileKeyManager] Deleting RSA key parameters file C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.credentials_rsaparams
+[2026-12-18 10:58:42Z INFO Terminal] WRITE LINE: Succeeded: Removing .credentials
+[2026-12-18 10:58:42Z INFO Terminal] WRITE LINE: Removing .agent
+[2026-12-18 10:58:42Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:58:42Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:58:42Z INFO HostContext] Well known config file 'ProxyCredentials': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.proxycredentials'
+[2026-12-18 10:58:42Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:58:42Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:58:42Z INFO HostContext] Well known config file 'ProxyBypass': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.proxybypass'
+[2026-12-18 10:58:42Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:58:42Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:58:42Z INFO HostContext] Well known config file 'Proxy': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.proxy'
+[2026-12-18 10:58:42Z INFO VstsAgentWebProxy] Delete .proxy file: C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.proxy
+[2026-12-18 10:58:42Z INFO HostContext] Well known directory 'Bin': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\bin'
+[2026-12-18 10:58:42Z INFO HostContext] Well known directory 'Root': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent'
+[2026-12-18 10:58:42Z INFO HostContext] Well known config file 'Certificates': 'C:\Users\anant\OneDrive\Desktop\TrainingCloudHub-ReactJS\agent\.certificates'
+[2026-12-18 10:58:42Z INFO Terminal] WRITE LINE: Succeeded: Removing .agent
