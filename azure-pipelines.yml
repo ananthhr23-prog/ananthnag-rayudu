@@ -1,4 +1,7 @@
 
+
+
+
 trigger:
   - main
 
@@ -9,31 +12,24 @@ variables:
   dockerRegistryServiceConnection: 'anrayudu-svc'
   containerRegistry: 'anandacr01.azurecr.io'
   repository: 'anrayudu-vm'
-
   dockerfilepath: '$(Build.SourcesDirectory)/Dockerfile'
   buildContext: '$(Build.SourcesDirectory)'
   tag: '$(Build.BuildId)'
-  azureServiceConnection: 'anand-svc02'
 
 stages:
-
-  # ==========================================
-  # STAGE 1: BUILD AND PUSH DOCKER IMAGE
-  # ==========================================
-
   - stage: buildstage
-    displayName: Docker Build Stage
+    displayName: Docker Build and Push Stage
 
     jobs:
       - job: buildjob
-        displayName: Docker Build and Push
+        displayName: Build and Push Docker Image
 
         steps:
           - task: Docker@2
             displayName: Build and Push Docker Image
             inputs:
-              containerRegistry: '$(dockerRegistryServiceConnection)'
-              repository: '$(repository)'
+              containerRegistry: 'anrayudu-svc'
+              repository: 'anrayudu-vm'
               command: 'buildAndPush'
               Dockerfile: '$(dockerfilepath)'
               buildContext: '$(buildContext)'
