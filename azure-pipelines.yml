@@ -39,21 +39,3 @@ stages:
               buildContext: '$(buildContext)'
               tags: |
                 $(tag)
-
-  # ==========================================
-  # STAGE 2: DEPLOYMENT STAGE
-  # ==========================================
-
-  - stage: deploymentstage
-    displayName: Deployment Stage
-    dependsOn: buildstage
-    condition: succeeded()
-
-    jobs:
-      - job: deploymentjob
-        displayName: Deploy Application
-        steps:
-          - script: |
-              echo "Docker image build and push completed successfully."
-              echo "Image: $(containerRegistry)/$(repository):$(tag)"
-            displayName: Verify Docker Image Details
