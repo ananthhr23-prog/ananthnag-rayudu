@@ -1,3 +1,4 @@
+
 trigger:
   - main
 
@@ -12,12 +13,9 @@ variables:
   buildContext: '$(Build.SourcesDirectory)'
   tag: '$(Build.BuildId)'
 
-
 stages:
 
-  # ==========================================
   # STAGE 1: BUILD AND PUSH DOCKER IMAGE
-  # ==========================================
 
   - stage: buildstage
     displayName: Docker Build Stage
@@ -27,12 +25,13 @@ stages:
         displayName: Docker Build and Push
 
         steps:
-           - task: Docker@2
-             inputs:
-               containerRegistry: 'anrayudu-svc'
-               repository: 'anrayudu-vm'
-               command: 'buildAndPush'
-               Dockerfile: '$(dockerfilepath)'
-               buildContext: '$(builcontext)'
-               tags: '$(tag)'
-               
+          - task: Docker@2
+            displayName: Build and Push Docker Image
+            inputs:
+              containerRegistry: '$(dockerRegistryServiceConnection)'
+              repository: '$(repository)'
+              command: 'buildAndPush'
+              Dockerfile: '$(dockerfilepath)'
+              buildContext: '$(buildContext)'
+              tags: |
+                $(tag)
